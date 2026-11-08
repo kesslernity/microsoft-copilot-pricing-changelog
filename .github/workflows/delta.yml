@@ -1,0 +1,108 @@
+name: delta
+
+# What this can and cannot check, stated plainly.
+#
+# The archify CLI that renders and compares these models is a local skill. It
+# is not published on npm and there is no public install step, so a hosted
+# GitHub runner cannot obtain it. Writing an install line that does not exist
+# would give a red build on day one and teach everyone to ignore the badge.
+#
+# So this workflow has two tiers.
+#
+#   Tier 1, always runs, no dependencies at all:
+#     the structural gates in scripts/snapshot.mjs --validate-only. They catch
+#     the mistakes that actually happen: a misnamed snapshot, invalid JSON, a
+#     missing required key, a duplicate component id, a long dash, a snapshot
+#     committed without its delta, and a README block hand-edited away from the
+#     committed receipt.
+#
+#   Tier 2, runs only where archify is reachable:
+#     finalize both input models and rebuild the delta, then fail if the
+#     committed artifacts drift from the rebuild. It is skipped with a notice
+#     when archify is absent, never failed.
+#
+# To turn tier 2 on, make the CLI reachable in one of two ways:
+#   a) vendor it at vendor/archify/bin/archify.mjs in this repository, or
+#   b) run this workflow on a self-hosted runner that has it, and set the
+#      repository variable ARCHIFY_BIN to its absolute path.
+# Until then the delta is built and committed by the author, and tier 1 is what
+# guards the pull request.
+
+on:
+  push:
+    paths:
+      - 'model/**'
+      - 'scripts/**'
+      - '.github/workflows/delta.yml'
+  pull_request:
+    paths:
+      - 'model/**'
+      - 'scripts/**'
+      - '.github/workflows/delta.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gates:
+    name: Structural gates
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.11.0'
+
+      # Tier 1. No install step, because there is nothing to install.
+      - name: Validate the snapshots
+        run: node scripts/snapshot.mjs --validate-only
+
+      - name: Prove the entry point parses
+        run: node scripts/snapshot.mjs --help > /dev/null
+
+      - name: Look for the archify CLI
+        id: archify
+        env:
+          ARCHIFY_BIN: ${{ vars.ARCHIFY_BIN }}
+        run: |
+          if [ -f "vendor/archify/bin/archify.mjs" ]; then
+            echo "path=vendor/archify/bin/archify.mjs" >> "$GITHUB_OUTPUT"
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          elif [ -n "${ARCHIFY_BIN:-}" ] && [ -f "$ARCHIFY_BIN" ]; then
+            echo "path=$ARCHIFY_BIN" >> "$GITHUB_OUTPUT"
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=archify not available::The comparator is a local skill and is not on npm, so this runner cannot rebuild the delta. Structural gates ran; the render and compare gates did not. See the comment at the top of .github/workflows/delta.yml."
+          fi
+
+      # Tier 2, first half. A model that cannot be finalized at showcase must
+      # never reach the README, so this is a hard failure where it can run.
+      - name: Finalize every model and rebuild the delta
+        if: steps.archify.outputs.found == 'true'
+        env:
+          ARCHIFY_BIN: ${{ steps.archify.outputs.path }}
+        # --no-png: the raster export drives system Chrome, which this runner
+        # does not have. The committed PNG is left untouched and the HTML and
+        # receipt are rebuilt, which is what the drift check below reads.
+        run: node scripts/snapshot.mjs --gate --no-png
+
+      # Tier 2, second half. The committed delta is the published artifact, so
+      # it has to be the one the inputs actually produce.
+      - name: Fail on drift between the committed delta and the rebuild
+        if: steps.archify.outputs.found == 'true'
+        run: |
+          if ! git diff --exit-code -- deltas README.md; then
+            echo "::error title=Committed delta is stale::The rebuilt delta or the README block differs from what is committed. Run scripts/snapshot.mjs locally and commit the result."
+            exit 1
+          fi
+
+      - name: Keep the delta as a build artifact
+        if: steps.archify.outputs.found == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: delta
+          path: deltas/**
+          if-no-files-found: ignore

@@ -1,0 +1,14 @@
+# Scratch from "snapshot.mjs --gate". The finalize receipts and browser-check
+# evidence are per-run and are not the product.
+.archify/
+
+# The delta directories under deltas/ are NOT ignored. They are generated, but
+# they are also what readers open, so they ship in the repository.
+
+node_modules/
+package-lock.json
+
+.claude-flow/
+.swarm/
+ruvector.db
+.DS_Store
