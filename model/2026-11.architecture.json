@@ -267,7 +267,7 @@
       "id": "ctrl-spend-limits",
       "type": "security",
       "label": "Spending policies",
-      "sublabel": "Per-user cap, 2,000 minimum",
+      "sublabel": "Optional cap, 2,000 floor",
       "tag": "Identity and resource based",
       "pos": [
         940,
@@ -372,7 +372,7 @@
       "id": "runtime-copilot-managed-runtime",
       "type": "backend",
       "label": "Copilot Managed Runtime",
-      "sublabel": "None published",
+      "sublabel": "0.1 credits per API call",
       "tag": "Building and running both bill",
       "pos": [
         640,
@@ -653,7 +653,7 @@
       "items": [
         "The per-user subscription still covers Copilot Chat plus Copilot in Word, Excel, PowerPoint, OneNote, Outlook and Teams, with access to multiple models.",
         "Verbatim, p.14: 'There are no incremental charges for Work IQ accessed in Microsoft Copilot experiences such as chats, AI experiences in apps such as Word, Excel, PowerPoint, or agents natively included in Microsoft Copilot such as Researcher, Facilitator and Analyst.'",
-        "Verbatim, pp.14 and 27: 'Microsoft Copilot is natively built on Work IQ and does not need to leverage Work IQ APIs.'",
+        "Verbatim, p.14: 'Microsoft Copilot is natively built on Work IQ and does not need to leverage Work IQ APIs.' That sentence is on p.14 only. Page 27 corroborates the inclusion in different words, listing 'Work IQ grounding across emails, calendar, files, people, and organizational context' among the per-user subscription inclusions.",
         "A custom agent is not metered for being custom. Learn's Copilot Studio billing-rates table carries a 'Used by Microsoft 365 Copilot licensed user' column reading 'No charge' on every row, tenant graph grounding at 10 credits included, and the licensing page states it plainly: 'If you have a Microsoft 365 Copilot license, using agents in Copilot Chat, Microsoft Teams, or SharePoint for classic answers, generative answers, or Microsoft Graph tenant grounding isn't charged when the agent runs with your authenticated identity.' Footnote 1 sets the conditions: standard harness, authenticated licensed identity, fair usage limits. Agent flows qualify only on the 'When an agent calls the flow' trigger, autonomous runs do not, and Computer-Using Agents are excluded.",
         "The seat is flat and unchanged at $30.00. The metered layer sits beside it, on top of it, not instead of it."
       ]
@@ -703,7 +703,7 @@
         "Work IQ APIs did not exist publicly in May. They were announced 2 June 2026, reached general availability 16 June 2026, and created the entitlement boundary quoted above.",
         "The metered service list in the admin center grew from nothing to seven rows: Cowork, Advanced work in SharePoint, Advanced work in OneDrive, Work IQ API, Copilot Managed Runtime, Teams Phone Agent and Code.",
         "Admin controls were added in the Microsoft 365 admin center rather than moved there: a Cost Management dashboard with identity-based and resource-based policies, reader-only roles for finance, and a Graph API that reports credits and never currency. Power Platform admin center controls continue to apply until a Microsoft 365 spending policy covers that scope, and prepaid capacity pack consumption is still monitored only there.",
-        "Microsoft now publishes a floor on a control it did not publish in May: 'Monthly budget limit for users: Set at least 2,000 credits per user per month.' It floors the optional per-user cap an admin sets, not the amount billed.",
+        "Microsoft now publishes a floor on a control it did not publish in May: 'Monthly budget limit for users: Set at least 2,000 credits per user per month' (a bullet on the page, with no terminal period). It floors the optional per-user cap an admin sets, not the amount billed.",
         "Microsoft renamed Microsoft 365 Copilot to Microsoft Copilot in August 2026, so the November licensing text reads 'the Microsoft Copilot license' where July read 'the Microsoft 365 Copilot license'.",
         "The Credits Guide grew from 12 pages in July 2026 to 30 pages, and its canonical PDF path changed from Microsoft-Copilot-Credits-Guide.pdf to CopilotCreditsGuide.pdf."
       ]
@@ -713,8 +713,8 @@
       "title": "Still not published",
       "items": [
         "Per-task credit figures for Cowork. They sit in a rasterised graphic labelled 'rough planning estimates' and are not extractable. Use aka.ms/CopilotCreditPlanningModel instead of quoting a number.",
-        "Any per-call rate for the Work IQ Chat API or Context API. The illustrative per-query ranges in the June 2026 edition were removed in July and must not be cited.",
-        "Numeric credit rates for Copilot Managed Runtime, Advanced work in SharePoint, Advanced work in OneDrive, Copilot Code and Teams Phone Agent. They are named as usage-based-billing services and described, but no rate was extractable.",
+        "Any per-call or per-unit rate for the Work IQ Chat API or Context API. The November 2026 rate table prints 'Variable' against that row and gives no unit. The same page carries illustrative per-task bands, light 15-30, medium 30-60, heavy 60-100 credits, introduced 'The ranges below are illustrative and will vary with the complexity of the query'. Scenario estimates, not a rate: quote them as illustrative or not at all.",
+        "Numeric credit rates for Advanced work in SharePoint, Advanced work in OneDrive, Copilot Code and Teams Phone Agent. They are named as usage-based-billing services and described, but no rate was extractable. Copilot Managed Runtime has left this list: the November 2026 edition publishes 0.1 Copilot Credits per API call for it on p.24.",
         "Whether Cowork and Work IQ API spend can draw on capacity packs. The manage page puts packs first in the order; the capacity-packs page scopes pack credits to Copilot Chat and SharePoint agent usage. The two pages do not resolve each other.",
         "Whether Agent P3 credits are drawn before overage billing. That sentence was on the Learn manage page in July 2026 and is absent from the 30 October 2026 revision. Treat it as unconfirmed, not as removed.",
         "The sentence 'No Cowork entitlements are included with the Microsoft Copilot subscription' is quotable from the July, August and September editions and is not in the extractable text of the November edition. The fact still holds structurally; the quote is stale."

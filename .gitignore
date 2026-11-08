@@ -23,3 +23,8 @@ ruvector.db
 # The delta HTML carries a native Export SVG button. A pre-baked SVG that
 # nothing rebuilds goes stale beside freshly built artifacts and reads as current.
 deltas/**/delta.svg
+
+# Scratch written by local tooling. Untracked and not ours to publish; a git add -A
+# would otherwise sweep these onto a public repo.
+agentdb.rvf
+agentdb.rvf.lock

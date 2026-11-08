@@ -313,8 +313,18 @@ function renderBlock(pair, baseDate, headDate, receipt) {
   // The counters printed on the image roll components, routes and regions into one
   // number, so they read higher than the sentence above. Say why, rather than leaving
   // a reader to decide which of the two is wrong.
+  //
+  // "region moves" was the wrong noun and it contradicted the colour key two
+  // sections down, where Moved is blue and explicitly not news. regionsTouched is
+  // added + removed + changed, none of which is a move: a boundary that actually
+  // moved on the canvas is boundaries.geometryChanged, it is counted in layoutOnly,
+  // and it gets its own sentence below. Count what the receipt counts.
   if (split.total > 0 && regionsTouched > 0) {
-    sentences.push(`The image counters run higher because they also include routes and ${plural(regionsTouched, 'region move', 'region moves')}.`)
+    sentences.push(`The image counters run higher because they also include routes and ${plural(regionsTouched, 'region change', 'region changes')}.`)
+  }
+  const regionsMoved = sum(boundaries, ['geometryChanged'])
+  if (split.total > 0 && regionsMoved > 0) {
+    sentences.push(`${plural(regionsMoved, 'region', 'regions')} also moved on the canvas, which is layout and not a terms change.`)
   }
 
   if (split.total > 0) {
