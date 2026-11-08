@@ -52,6 +52,8 @@ Colours in the rendered delta:
 | Amber | Dotted | `~` | Changed. A figure, a rule, a scope or a prerequisite moved. |
 | Blue | Solid | `↔` | Moved or rerouted. The node sits somewhere else on the canvas, or a connection takes a different path. |
 
+**One collision to know about.** Green marks an added node, and green is also the node-type colour for a metered surface. So an unchanged metered surface and a newly added one carry the same fill, and only the small corner `+` badge separates them. When the badge is hard to read, trust the receipt rather than the colour: `changes` lists every added node by id, and anything absent from it did not change.
+
 **Blue is not news.** A moved node is repositioning, not a terms change. The receipt separates the two for you: every entry in `changes` carries a `classifications` array, and only `semantic`, `topology` and `scope` describe something Microsoft actually did. A `geometry` classification describes something the author did to the layout. Any summary generated from this repository counts those separately, and so should any summary you write from it.
 
 The receipt also carries `changedFields` as JSON pointers, so you can see which field of which surface moved without opening either model.
