@@ -46,7 +46,7 @@ If instead Microsoft moved the figure after the snapshot was taken, the old snap
 - **Vendor-neutral.** Microsoft is cited as a source. Not praised, not attacked.
 - **The seat did not go metered.** The June 2026 change added a metered layer alongside a seat whose price did not move. Wording that implies seats are going away or that the seat became consumption-priced is factually wrong and gets corrected in review.
 - **Quote, do not paraphrase.** Where Microsoft states something plainly, carry the sentence verbatim in the `fact` field and let the quotation marks do the work.
-- **No safety-critical claims.** Nothing in this repository advises using Copilot for safety authorisation work: permits to work, isolation, confined space entry, job safety analysis, incident classification or inspection sign-off. Billing surfaces only.
+- **No safety-critical claims.** An assistant prepares, a human decides. This repository maps billing surfaces only. Safety authorisation work (permits to work, isolation, confined space entry, job safety analysis, incident classification, inspection sign-off) stays with the named, authorised person who signs it. Nothing here suggests otherwise.
 
 ## Running the build
 
