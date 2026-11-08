@@ -1,6 +1,6 @@
 # Licence
 
-copilot-entitlement-map
+microsoft-copilot-pricing-changelog
 
 Copyright (c) 2026 Mathieu Kessler
 

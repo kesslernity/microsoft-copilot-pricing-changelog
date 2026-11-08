@@ -46,7 +46,7 @@ const DASH_GLOBS = [
 ]
 
 const USAGE = `
-The Copilot Entitlement Map: build the next delta.
+Microsoft Copilot Pricing Changelog: build the next delta.
 
   node scripts/snapshot.mjs [options]
 

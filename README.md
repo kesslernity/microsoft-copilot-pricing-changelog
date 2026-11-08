@@ -1,13 +1,13 @@
-# The Copilot Entitlement Map
+# Microsoft Copilot Pricing Changelog
 
-> **A dated, machine-diffable map of how Microsoft 365 Copilot is actually billed: what a seat includes, what it does not, what is metered on top of it, and in what order consumption is drawn down.**
+> **What changed in Microsoft Copilot pricing, and when.** Each release is a dated, sourced map of what a seat includes, what it does not, what is metered on top of it, and in what order consumption is drawn down. Every new map is machine-diffed against the one before it, so the change is generated rather than claimed.
 
 > **Status: November 2026 snapshot published, sources read 8 November 2026.** Every figure in this repository is bound to a snapshot date and to a primary Microsoft source, listed in [SOURCES.md](SOURCES.md). This is an independent, vendor-neutral map. It is not affiliated with or endorsed by Microsoft, it is not pricing advice, and it is not a quotation: your own EA, MCA or CSP agreement is what actually prices your tenant.
 
-[![GitHub stars](https://img.shields.io/github/stars/kesslernity/copilot-entitlement-map?style=flat-square)](https://github.com/kesslernity/copilot-entitlement-map/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/kesslernity/microsoft-copilot-pricing-changelog?style=flat-square)](https://github.com/kesslernity/microsoft-copilot-pricing-changelog/stargazers)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Start here, free:** [What a Copilot rollout actually costs](https://www.kesslernity.com/copilot-costs-guide?utm_source=github&utm_medium=readme&utm_campaign=copilot-entitlement-map&utm_content=hero). This repository is a map of the billing terms, not the terms themselves. Your EA, MCA or CSP agreement is what governs.
+**Start here, free:** [What a Copilot rollout actually costs](https://www.kesslernity.com/copilot-costs-guide?utm_source=github&utm_medium=readme&utm_campaign=microsoft-copilot-pricing-changelog&utm_content=hero). This repository is a map of the billing terms, not the terms themselves. Your EA, MCA or CSP agreement is what governs.
 
 ---
 
@@ -61,7 +61,7 @@ The receipt also carries `changedFields` as JSON pointers, so you can see which 
 ## Layout
 
 ```
-copilot-entitlement-map/
+microsoft-copilot-pricing-changelog/
 ├── model/                          one dated snapshot per file, the source of truth
 │   ├── 2026-05.architecture.json
 │   └── 2026-11.architecture.json
