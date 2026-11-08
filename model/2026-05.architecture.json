@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Microsoft Copilot entitlement map: May 2026",
+    "output": "out/2026-05.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "viewBox": [
+      1200,
+      840
+    ],
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "cloud": {
+          "label": "Per-user licence"
+        },
+        "frontend": {
+          "label": "Inside the seat"
+        },
+        "external": {
+          "label": "Outside the seat"
+        },
+        "database": {
+          "label": "Credit pool"
+        },
+        "messagebus": {
+          "label": "Pay-as-you-go rate"
+        },
+        "backend": {
+          "label": "Metered surface"
+        },
+        "security": {
+          "label": "Tenant control"
+        }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "seat-m365-e3",
+      "type": "cloud",
+      "label": "Microsoft 365 E3",
+      "sublabel": "$36.00 user/month, annual",
+      "tag": "Base suite",
+      "pos": [
+        40,
+        40
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "seat-m365-e5",
+      "type": "cloud",
+      "label": "Microsoft 365 E5",
+      "sublabel": "$57.00 user/month, annual",
+      "tag": "Base suite",
+      "pos": [
+        340,
+        40
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "seat-m365-e7",
+      "type": "cloud",
+      "label": "Microsoft 365 E7",
+      "sublabel": "$99.00 user/month, annual",
+      "tag": "E5 + Copilot + Agent 365",
+      "pos": [
+        640,
+        40
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "seat-copilot-business-smb",
+      "type": "cloud",
+      "label": "Copilot Business (SMB)",
+      "sublabel": "$21.00 list, $18.00 promo",
+      "tag": "Up to 300 users",
+      "pos": [
+        40,
+        170
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "seat-copilot-addon",
+      "type": "cloud",
+      "label": "Microsoft 365 Copilot",
+      "sublabel": "$30.00 user/month, annual",
+      "tag": "Add-on, eligible base needed",
+      "pos": [
+        340,
+        170
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "seat-agent-365",
+      "type": "cloud",
+      "label": "Microsoft Agent 365",
+      "sublabel": "$15.00 user/month, annual",
+      "tag": "Per user, never per agent",
+      "pos": [
+        640,
+        170
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "incl-first-party-copilot-experiences",
+      "type": "frontend",
+      "label": "First-party Copilot",
+      "sublabel": "Included, no extra charge",
+      "tag": "Chat and the Microsoft 365 apps",
+      "pos": [
+        40,
+        300
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "incl-prebuilt-agents",
+      "type": "frontend",
+      "label": "Pre-built agents",
+      "sublabel": "Included, not separately metered",
+      "tag": "Researcher, Analyst, Facilitator",
+      "pos": [
+        340,
+        300
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "incl-work-iq-grounding",
+      "type": "frontend",
+      "label": "Work IQ grounding",
+      "sublabel": "Included, no extra charge",
+      "tag": "Email, calendar, files, people",
+      "pos": [
+        640,
+        300
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "pack-capacity",
+      "type": "database",
+      "label": "Credit capacity pack",
+      "sublabel": "25,000 credits per pack, monthly",
+      "tag": "Prepaid, no rollover",
+      "pos": [
+        40,
+        430
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "prepaid-p3",
+      "type": "database",
+      "label": "Credit pre-purchase (P3)",
+      "sublabel": "One-year prepaid commitment",
+      "tag": "Account team only",
+      "pos": [
+        340,
+        430
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "rate-paygo",
+      "type": "messagebus",
+      "label": "Pay-as-you-go meter",
+      "sublabel": "$0.01 per Copilot Credit",
+      "tag": "Billed monthly in arrears",
+      "pos": [
+        640,
+        430
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "meter-copilot-credits",
+      "type": "database",
+      "label": "Copilot Credits",
+      "sublabel": "$0.01 per credit, Studio scope",
+      "tag": "Copilot Studio currency",
+      "pos": [
+        340,
+        560
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "meter-cowork",
+      "type": "backend",
+      "label": "Copilot Cowork",
+      "sublabel": "None published",
+      "tag": "Frontier early access, unbilled",
+      "pos": [
+        40,
+        690
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "meter-copilot-studio",
+      "type": "backend",
+      "label": "Copilot Studio agents",
+      "sublabel": "Metered per feature",
+      "tag": "Not per conversation",
+      "pos": [
+        340,
+        690
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "meter-copilot-chat-unlicensed",
+      "type": "backend",
+      "label": "Chat + SharePoint agents",
+      "sublabel": "$0.01 per credit, or a pack",
+      "tag": "Credits are the unit of use",
+      "pos": [
+        640,
+        690
+      ],
+      "size": [
+        200,
+        64
+      ]
+    },
+    {
+      "id": "ctrl-spend-limits",
+      "type": "security",
+      "label": "Consumption controls",
+      "sublabel": "No published credit floor",
+      "tag": "Power Platform admin center",
+      "pos": [
+        940,
+        560
+      ],
+      "size": [
+        200,
+        64
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Per-user licences, billed flat",
+      "wraps": [
+        "seat-m365-e3",
+        "seat-m365-e5",
+        "seat-m365-e7",
+        "seat-copilot-business-smb",
+        "seat-copilot-addon",
+        "seat-agent-365"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Inside the seat: no incremental charge",
+      "wraps": [
+        "incl-first-party-copilot-experiences",
+        "incl-prebuilt-agents",
+        "incl-work-iq-grounding"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "How the tenant credit pool is funded",
+      "wraps": [
+        "pack-capacity",
+        "prepaid-p3",
+        "rate-paygo"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Metered on top: every surface here draws Copilot Credits",
+      "wraps": [
+        "meter-cowork",
+        "meter-copilot-studio",
+        "meter-copilot-chat-unlicensed"
+      ]
+    },
+    {
+      "kind": "security-group",
+      "label": "Tenant spend controls",
+      "wraps": [
+        "ctrl-spend-limits"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "e3-eligible",
+      "from": "seat-m365-e3",
+      "to": "seat-copilot-addon",
+      "label": "eligible base"
+    },
+    {
+      "id": "e5-eligible",
+      "from": "seat-m365-e5",
+      "to": "seat-copilot-addon",
+      "label": "eligible base"
+    },
+    {
+      "id": "e7-bundles-copilot",
+      "from": "seat-m365-e7",
+      "to": "seat-copilot-addon",
+      "label": "bundled"
+    },
+    {
+      "id": "e7-bundles-agent365",
+      "from": "seat-m365-e7",
+      "to": "seat-agent-365",
+      "label": "bundled"
+    },
+    {
+      "id": "seat-grants-first-party",
+      "from": "seat-copilot-addon",
+      "to": "incl-first-party-copilot-experiences",
+      "label": "includes"
+    },
+    {
+      "id": "seat-grants-prebuilt",
+      "from": "seat-copilot-addon",
+      "to": "incl-prebuilt-agents",
+      "label": "includes"
+    },
+    {
+      "id": "seat-grants-work-iq",
+      "from": "seat-copilot-addon",
+      "to": "incl-work-iq-grounding",
+      "label": "includes"
+    },
+    {
+      "id": "pack-funds-pool",
+      "from": "pack-capacity",
+      "to": "meter-copilot-credits",
+      "label": "drawn first",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "p3-funds-pool",
+      "from": "prepaid-p3",
+      "to": "meter-copilot-credits",
+      "label": "prepaid",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "paygo-funds-pool",
+      "from": "rate-paygo",
+      "to": "meter-copilot-credits",
+      "label": "then overage",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "pool-funds-studio",
+      "from": "meter-copilot-credits",
+      "to": "meter-copilot-studio",
+      "label": "funds",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "pool-funds-chat",
+      "from": "meter-copilot-credits",
+      "to": "meter-copilot-chat-unlicensed",
+      "label": "funds",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "limits-cap-pool",
+      "from": "ctrl-spend-limits",
+      "to": "meter-copilot-credits",
+      "label": "caps draw",
+      "fromSide": "left",
+      "toSide": "right"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "slate",
+      "title": "Snapshot, 2026-05",
+      "items": [
+        "The state of the terms on this date. Not advice, not a forecast. Every figure is bound to this date and to the source behind it.",
+        "Suite list prices are the Old Price column of the Microsoft licensing news page for the commercial update effective 1 July 2026.",
+        "Credits Guide editions start at June 2026, so the May picture is assembled from the pricing pages, Power Platform and capacity-pack documentation, and a Learn page carrying ms.date 2026-04-29.",
+        "Not affiliated with or endorsed by Microsoft."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "What the seat covers",
+      "items": [
+        "Copilot Chat plus Copilot in Word, Excel, PowerPoint, OneNote, Outlook and Teams, and Copilot Notebooks, at no incremental charge.",
+        "Microsoft's own pre-built agents (Researcher, Analyst, Facilitator) run under the seat with no credits attached.",
+        "Work IQ grounds the first-party experiences across email, calendar, files, people and organisational context. It had no public API surface on this date, so no entitlement question arose.",
+        "Agent 365 is licensed per user and never per agent. A May purchase carried no published prerequisite licence list."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "What draws credits",
+      "items": [
+        "Copilot Credits are the Copilot Studio consumption currency, renamed 1:1 from messages on 1 September 2025 at the same cent.",
+        "They are already the unit of consumption for Copilot Chat and SharePoint agents, funded by a capacity pack or pay-as-you-go.",
+        "There is no tenant-level pool spanning Cowork, Work IQ and Copilot Studio on this date.",
+        "Cowork is Frontier early access from 30 March 2026, not generally available, and no billing has started.",
+        "Capacity-pack credits are used first for Copilot Chat usage. Anything beyond the prepaid amount is billed automatically at the per-credit rate, with no service interruption."
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Not recovered at this date",
+      "items": [
+        "The capacity pack list price. The 25,000-credit quantity comes from a Learn page dated 2026-04-29, which pre-dates this snapshot, but the dollar figure was only first-party confirmed on 22 July 2026.",
+        "The pre-purchase plan tier table. The nine tiers are identical in the July and November 2026 guide editions, but no May-dated edition was recovered, so May tiers are inferred.",
+        "The Copilot Studio per-feature rate table. The earliest readable edition of the Learn billing-rates page carries ms.date 2026-06-11, after this snapshot.",
+        "The exact start and end dates of the SMB promotional window running in May. The $21.00 list and $18.00 promotional prices are solid; the window itself comes from a partner table, not a Microsoft page.",
+        "Negotiated enterprise volume discounts on the $30.00 add-on. Every reachable source is a reseller or partner blog. Check your own EA or CSP contract rather than list price."
+      ]
+    }
+  ]
+}

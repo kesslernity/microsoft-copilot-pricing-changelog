@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "compare",
+  "type": "architecture",
+  "comparatorVersion": 1,
+  "canonicalVersion": 1,
+  "completeness": "complete",
+  "proofLevel": "authored",
+  "base": {
+    "title": "Microsoft Copilot entitlement map: May 2026",
+    "rawSha256": "867e9fdacd4fbcd394cbff6927be3a216121fcd5d73cb0f8feba6f713622fc23",
+    "semanticSha256": "08f0cb77b514b79c9bda20ec82facc2395737d6079d4efc0aebfd4f83e1ed349",
+    "bytes": 12280
+  },
+  "head": {
+    "title": "Microsoft Copilot entitlement map: November 2026",
+    "rawSha256": "2301997e5ee595d0b531150e8d636baf349ad8cd3682bd5e8e45f5a13b8000ad",
+    "semanticSha256": "936da55438cafb1108fe21624b390b5dc85030c42648dbe3bd78eb3af48938fa",
+    "bytes": 20240
+  },
+  "summary": {
+    "components": {
+      "added": 10,
+      "changed": 9,
+      "evidenceChanged": 0,
+      "removed": 0,
+      "moved": 0
+    },
+    "connections": {
+      "added": 5,
+      "changed": 1,
+      "removed": 0,
+      "rerouted": 0
+    },
+    "boundaries": {
+      "added": 1,
+      "changed": 2,
+      "removed": 0,
+      "geometryChanged": 0
+    },
+    "presentationChanged": true,
+    "provenanceChanged": false
+  },
+  "changes": {
+    "components": [
+      {
+        "id": "ctrl-cost-management-dashboard",
+        "headLabel": "Cost Management",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "ctrl-spend-limits",
+        "baseLabel": "Consumption controls",
+        "headLabel": "Spending policies",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/label",
+          "/sublabel",
+          "/tag"
+        ]
+      },
+      {
+        "id": "ctrl-usage-alerts",
+        "headLabel": "Usage alerts",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "excl-custom-agent-grounding",
+        "headLabel": "Custom agent grounding",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "excl-work-iq-apis",
+        "headLabel": "Work IQ APIs",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "meter-copilot-code",
+        "headLabel": "Copilot Code",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "meter-copilot-credits",
+        "baseLabel": "Copilot Credits",
+        "headLabel": "Copilot Credits",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/sublabel",
+          "/tag"
+        ]
+      },
+      {
+        "id": "meter-cowork",
+        "baseLabel": "Copilot Cowork",
+        "headLabel": "Copilot Cowork",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/tag"
+        ]
+      },
+      {
+        "id": "meter-sharepoint-onedrive",
+        "headLabel": "SharePoint and OneDrive",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "meter-teams-phone-agent",
+        "headLabel": "Teams Phone Agent",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "meter-work-iq-chat-context-api",
+        "headLabel": "Work IQ Chat + Context",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "meter-work-iq-tools-api",
+        "headLabel": "Work IQ Tools API",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "pack-capacity",
+        "baseLabel": "Credit capacity pack",
+        "headLabel": "Credit capacity pack",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/sublabel"
+        ]
+      },
+      {
+        "id": "prepaid-p3",
+        "baseLabel": "Credit pre-purchase (P3)",
+        "headLabel": "Credit pre-purchase (P3)",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/sublabel",
+          "/tag"
+        ]
+      },
+      {
+        "id": "runtime-copilot-managed-runtime",
+        "headLabel": "Copilot Managed Runtime",
+        "status": "added",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "seat-agent-365",
+        "baseLabel": "Microsoft Agent 365",
+        "headLabel": "Microsoft Agent 365",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/tag"
+        ]
+      },
+      {
+        "id": "seat-copilot-business-smb",
+        "baseLabel": "Copilot Business (SMB)",
+        "headLabel": "Copilot Business (SMB)",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/tag"
+        ]
+      },
+      {
+        "id": "seat-m365-e3",
+        "baseLabel": "Microsoft 365 E3",
+        "headLabel": "Microsoft 365 E3",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/sublabel"
+        ]
+      },
+      {
+        "id": "seat-m365-e5",
+        "baseLabel": "Microsoft 365 E5",
+        "headLabel": "Microsoft 365 E5",
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/sublabel"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "apis-draw-pool",
+        "head": {
+          "from": "excl-work-iq-apis",
+          "to": "meter-copilot-credits",
+          "label": "billed on use"
+        },
+        "status": "added",
+        "classifications": [
+          "topology"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "custom-agents-draw-pool",
+        "head": {
+          "from": "excl-custom-agent-grounding",
+          "to": "meter-copilot-credits",
+          "label": "billed on use"
+        },
+        "status": "added",
+        "classifications": [
+          "topology"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "dashboard-hosts-policies",
+        "head": {
+          "from": "ctrl-cost-management-dashboard",
+          "to": "ctrl-spend-limits",
+          "label": "hosts policies"
+        },
+        "status": "added",
+        "classifications": [
+          "topology"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "dashboard-sets-alerts",
+        "head": {
+          "from": "ctrl-cost-management-dashboard",
+          "to": "ctrl-usage-alerts",
+          "label": "configures"
+        },
+        "status": "added",
+        "classifications": [
+          "topology"
+        ],
+        "changedFields": []
+      },
+      {
+        "id": "p3-funds-pool",
+        "base": {
+          "from": "prepaid-p3",
+          "to": "meter-copilot-credits",
+          "label": "prepaid"
+        },
+        "head": {
+          "from": "prepaid-p3",
+          "to": "meter-copilot-credits",
+          "label": "drawn first"
+        },
+        "status": "changed",
+        "classifications": [
+          "semantic"
+        ],
+        "changedFields": [
+          "/label"
+        ]
+      },
+      {
+        "id": "pool-funds-cowork",
+        "head": {
+          "from": "meter-copilot-credits",
+          "to": "meter-cowork",
+          "label": "funds"
+        },
+        "status": "added",
+        "classifications": [
+          "topology"
+        ],
+        "changedFields": []
+      }
+    ],
+    "boundaries": [
+      {
+        "key": "region:Metered on top: every surface here draws Copilot Credits",
+        "kind": "region",
+        "label": "Metered on top: every surface here draws Copilot Credits",
+        "status": "changed",
+        "classifications": [
+          "scope"
+        ],
+        "changedFields": [
+          "/wraps"
+        ]
+      },
+      {
+        "key": "security-group:Outside the seat: billed on use",
+        "kind": "security-group",
+        "label": "Outside the seat: billed on use",
+        "status": "added",
+        "classifications": [
+          "scope"
+        ],
+        "changedFields": []
+      },
+      {
+        "key": "security-group:Tenant spend controls",
+        "kind": "security-group",
+        "label": "Tenant spend controls",
+        "status": "changed",
+        "classifications": [
+          "scope"
+        ],
+        "changedFields": [
+          "/wraps"
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "components": "components[].id",
+    "connections": "connections[].id (required)",
+    "boundaries": "boundaries[].kind + boundaries[].label (derived)"
+  },
+  "view": {
+    "visualPreset": "classic"
+  },
+  "limitations": [
+    "Authored Architecture IR only; no runtime impact, causality, risk, or mergeability is inferred.",
+    "Boundary identity is conservatively derived from kind + label."
+  ],
+  "artifact": {
+    "sha256": "b8f20aec35277dbbdce6e758e4608167b4e2dfed84d1236f9439b3924aeaefb4",
+    "bytes": 2533357
+  },
+  "validation": {
+    "checksPassed": 28,
+    "checkCount": 28,
+    "baseComposition": "pass",
+    "headComposition": "pass"
+  }
+}
