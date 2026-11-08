@@ -305,7 +305,7 @@ function renderBlock(pair, baseDate, headDate, receipt) {
   // number, so they read higher than the sentence above. Say why, rather than leaving
   // a reader to decide which of the two is wrong.
   if (split.total > 0 && regionsTouched > 0) {
-    sentences.push(`The counters on the image are higher because they also count routes and the ${plural(regionsTouched, 'grouping region', 'grouping regions')} that moved around these surfaces. A region is a boundary on the map, not something Microsoft bills for.`)
+    sentences.push(`The image counters run higher because they also include routes and ${plural(regionsTouched, 'region move', 'region moves')}.`)
   }
 
   if (split.total > 0) {
