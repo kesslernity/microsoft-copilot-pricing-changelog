@@ -15,9 +15,9 @@
   },
   "head": {
     "title": "Microsoft Copilot entitlement map: November 2026",
-    "rawSha256": "53084550c869d3f0b32545ca5c32967339c0f47914c475a1c5fd769a8e0da9cc",
-    "semanticSha256": "f5e7af5e580c4fd93c020a8b43eb9f60c2c9d72596bf659dd7b2fcfe812a41f4",
-    "bytes": 23578
+    "rawSha256": "24ef59b91d1f4c29b3ed468337737b3f18211d05482a97cd7eb10016fe4a7ae0",
+    "semanticSha256": "ad3c4090cb4299282f2f48783aa0bf1ff13787d524efce626902b16151984a29",
+    "bytes": 24216
   },
   "summary": {
     "components": {
@@ -384,8 +384,8 @@
     "Boundary identity is conservatively derived from kind + label."
   ],
   "artifact": {
-    "sha256": "fae323a4da582036b983a44d71f497aeea01e281efe494b78dd8a0dbb13bbd18",
-    "bytes": 2537351
+    "sha256": "b90c4291748f6380592fd9b5afae7a2e8473ead4b96eb64b036e8d799891f327",
+    "bytes": 2538093
   },
   "validation": {
     "checksPassed": 28,
