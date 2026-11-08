@@ -2,12 +2,29 @@
 
 > **What changed in Microsoft Copilot pricing, and when.** Each release is a dated, sourced map of what a seat includes, what it does not, what is metered on top of it, and in what order consumption is drawn down. Every new map is machine-diffed against the one before it, so the change is generated rather than claimed.
 
-> **Status: November 2026 snapshot published, sources read 8 November 2026.** Every figure in this repository is bound to a snapshot date and to a primary Microsoft source, listed in [SOURCES.md](SOURCES.md). This is an independent, vendor-neutral map. It is not affiliated with or endorsed by Microsoft, it is not pricing advice, and it is not a quotation: your own EA, MCA or CSP agreement is what actually prices your tenant.
+> **Status: November 2026 snapshot published, sources read 8 November 2026.** Every figure is bound to a snapshot date and to a named source, and [SOURCES.md](SOURCES.md) grades each one as a Microsoft page you can open or an internal research note you cannot. The November 2026 snapshot is sourced to Microsoft pages throughout. The May 2026 baseline is a reconstruction, mostly read from pages dated after May or from an internal note, so treat it as the weaker side of every delta: [how well sourced the May baseline is](SOURCES.md#how-well-sourced-the-may-2026-baseline-is). This is an independent, vendor-neutral map. It is not affiliated with or endorsed by Microsoft, it is not pricing advice, and it is not a quotation: your own EA, MCA or CSP agreement is what actually prices your tenant.
 
 [![GitHub stars](https://img.shields.io/github/stars/kesslernity/microsoft-copilot-pricing-changelog?style=flat-square)](https://github.com/kesslernity/microsoft-copilot-pricing-changelog/stargazers)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 **Start here, free:** [What a Copilot rollout actually costs](https://www.kesslernity.com/copilot-costs-guide?utm_source=github&utm_medium=readme&utm_campaign=microsoft-copilot-pricing-changelog&utm_content=hero). This repository is a map of the billing terms, not the terms themselves. Your EA, MCA or CSP agreement is what governs.
+
+---
+
+## What changed, in one table
+
+Each row below is also a numbered line in [SOURCES.md](SOURCES.md#what-changed-between-the-two-snapshots), with the Microsoft page behind it. "What to check" is a verification step against your own agreement. This repository maps published terms and is not pricing advice.
+
+| What changed | Who it reaches | What to check | Effective date |
+|---|---|---|---|
+| Base suite list prices rose and the Copilot add-on did not. Microsoft 365 E3 $36.00 to $39.00, E5 $57.00 to $60.00, USD, Suites with Teams. The add-on held at $30.00 and E7 held at $99.00. | Anyone renewing or forecasting an E3 or E5 estate | Which of your lines actually moved, and whether you are on a with-Teams or no-Teams SKU. The Copilot line did not move either way. | Listed 1 July 2026, reaching each tenant at its next renewal after that date |
+| Copilot Credits went from a Copilot Studio currency to one tenant-wide pool spanning several usage-billed services. The rate did not move: $0.01 per credit. | FinOps, procurement, whoever owns the Microsoft 365 invoice | Whether anyone owns a line that is not priced per user and did not exist in May | No effective date published; pooled scope read 8 November 2026 |
+| Copilot Cowork moved from unbilled Frontier early access to general availability with usage-based billing. | Tenants that ran Cowork during Frontier early access | That Cowork usage now draws credits where it previously drew none | 16 June 2026 |
+| Work IQ APIs are published as outside the seat and billed on use. The meter follows the API path, not the word custom: Microsoft states no incremental charge for Work IQ reached through first-party Copilot experiences, and a standard-harness Copilot Studio agent run under a licensed user's authenticated identity in Copilot Chat, Teams or SharePoint is published as no charge. | Teams building custom or third-party agents | Which of your agents call the Work IQ APIs, which run autonomously, and which run inside first-party Copilot under a licensed identity | Announced 2 June 2026, generally available 16 June 2026 |
+| Spend controls are published in a Microsoft 365 admin center Cost Management dashboard: spending policies, usage alerts, reader-only roles, a credit-requests workflow, and a Graph API that reports credits and never currency. Power Platform admin center controls continue to apply alongside it. | Microsoft 365 admins, finance | Who can set a policy in your tenant today, and what a user meets when a limit is reached. The published 2,000-credit figure floors an optional per-user cap, it is not a minimum spend. | No effective date published; Learn pages dated 30 October 2026 |
+| Microsoft Agent 365 held at $15.00 and gained a published prerequisite licence list for new purchases. | Anyone pricing a new Agent 365 purchase | Whether your tenant already holds a listed prerequisite. Product Terms makes it a condition of purchase; the Partner Center notice says only that capabilities may be unavailable without it. | 1 June 2026, new purchases only |
+
+**Read the changes without downloading anything.** [What changed between the two snapshots](SOURCES.md#what-changed-between-the-two-snapshots) is the numbered list, with a source on each line. [The November citation table](SOURCES.md#snapshot-2026-11) binds every figure to the page it came from. [Not verified, and why](SOURCES.md#not-verified-and-why) lists what Microsoft does not publish. The [receipt](deltas/2026-05__2026-11/receipt.json) renders on GitHub. The interactive delta does not, and the section below says why.
 
 ---
 
@@ -19,11 +36,13 @@
 **2026-05 to 2026-11: 10 billing surfaces added, 0 removed, 9 changed in substance, and 6 routes added, removed or re-stated.** The image counters run higher because they also include routes and 3 region moves. 28 of the 28 recorded changes carry a semantic, topology or scope classification, which is the news; 20 of those are semantic. No change in this delta is geometry only. Counts read from `deltas/2026-05__2026-11/receipt.json`, never typed.
 <!-- DELTA:END -->
 
-Open [`deltas/2026-05__2026-11/delta.html`](deltas/2026-05__2026-11/delta.html) for the interactive version: a Before, Delta and After toggle, per-change stepper, and SVG export. It is a 2 MB standalone file, so download it and open it locally rather than expecting GitHub to render it.
+Open [`deltas/2026-05__2026-11/delta.html`](deltas/2026-05__2026-11/delta.html) for the interactive version: a Before, Delta and After toggle, per-change stepper, and SVG export. It is a 2.5 MB standalone file and neither GitHub route will show it: the blob view refuses a file that size, and raw.githubusercontent.com serves it as `text/plain` with `nosniff`, so the raw URL shows source and not a page. Download it and open the local copy.
 
-**What moved between the two snapshots, in one sentence, as at 8 November 2026:** the Microsoft 365 Copilot seat list price held at $30.00 per user per month across the whole window while the base suites rose on 1 July 2026 (E3 $36.00 to $39.00, E5 $57.00 to $60.00), and alongside that unchanged seat a metered layer grew from a single Copilot Studio currency into a tenant-pooled credit spanning seven usage-billed services, with its own spending policies, a published floor of 2,000 credits per user per month, and a Cost Management dashboard in the Microsoft 365 admin center.
+**What moved between the two snapshots, in one sentence, as at 8 November 2026:** the Microsoft 365 Copilot seat list price held at $30.00 per user per month across the whole window while the base suite list prices rose on 1 July 2026 (E3 $36.00 to $39.00, E5 $57.00 to $60.00, USD, Suites with Teams, reaching each tenant at its next renewal after that date), and alongside that unchanged seat a metered layer grew from a single Copilot Studio currency into a tenant-pooled credit spanning seven usage-billed services, with its own spending policies, a published floor of 2,000 credits on the optional per-user monthly budget limit an admin may set, and a Cost Management dashboard in the Microsoft 365 admin center.
 
 The seat did not go metered. A metered layer was added beside a seat whose price did not move, and the two are billed separately.
+
+And 2,000 credits is a floor on a limit, not a floor on a bill. It is the least an admin may set the optional per-user monthly cap to; Microsoft states that spending policies "are limit-based controls and don't reserve or allocate Copilot Credits to users or groups". Credits are billed on consumption, so a tenant that configures the cap and consumes nothing is charged nothing. There is no minimum purchase and no minimum charge at this figure.
 
 **Cadence.** A new snapshot lands when Microsoft changes a published billing term, and at minimum once a quarter even when nothing moved, because "nothing moved" is itself worth recording and dating. A quarter with no new snapshot means the map is unmaintained, and you should read it as such.
 
@@ -35,7 +54,7 @@ A static pricing map is wrong within a quarter and becomes a liability the momen
 
 That protects against obsolescence, not against error. A snapshot can still be wrong because a figure was transcribed badly, a source was misread, or Microsoft later corrected its own page. Those are fixed in place, in the snapshot that carries them, with the source that proves the fix, and the delta is rebuilt from the corrected models. A correction is recorded as a correction and never backdated into a change Microsoft did not make.
 
-That is also why prices and rates belong in this model, which is the opposite of the usual rule for public content. Every figure is bound to a snapshot date and to a source, so a number can go out of date without ever becoming false.
+That is also why prices and rates belong in this model, which is the opposite of the usual rule for public content. Every figure is bound to a snapshot date and to a source, so a number can go out of date without the record of what was read becoming wrong. That holds only as far as the source does, and SOURCES.md grades the sources: the May 2026 baseline is reconstructed, not read in May.
 
 ---
 
@@ -47,8 +66,8 @@ Colours in the rendered delta:
 
 | Colour | Style | Marker | Means |
 |---|---|---|---|
-| Green | Solid | `+` | Added. A surface, meter, pool, boundary or control that did not exist in the previous snapshot. |
-| Red | Dashed | `−` | Removed. It was published then and is not published now. |
+| Green | Solid | `+` | Added. A surface, meter, pool, boundary or control that is not on the previous snapshot. That is a statement about the two maps: it can mean Microsoft published it inside the window, or that the earlier snapshot did not model it. SOURCES.md says which. |
+| Red | Dashed | `−` | Removed. It is on the previous snapshot and not on this one. The same caution applies in reverse. |
 | Amber | Dotted | `~` | Changed. A figure, a rule, a scope or a prerequisite moved. |
 | Blue | Solid | `↔` | Moved or rerouted. The node sits somewhere else on the canvas, or a connection takes a different path. |
 
@@ -69,7 +88,7 @@ microsoft-copilot-pricing-changelog/
 │   └── 2026-11.architecture.json
 ├── deltas/
 │   └── 2026-05__2026-11/           one directory per adjacent pair
-│       ├── delta.html              standalone interactive delta, roughly 2 MB
+│       ├── delta.html              standalone interactive delta, roughly 2.5 MB
 │       ├── delta.png               the raster this README leads with
 │       └── receipt.json            counts, classifications and changed fields
 ├── scripts/
