@@ -297,9 +297,18 @@ function renderBlock(pair, baseDate, headDate, receipt) {
 
   const headline = split.total === 0
     ? `**${baseDate} to ${headDate}: nothing changed.** The comparator recorded no difference between the two snapshots.`
-    : `**${baseDate} to ${headDate}: ${plural(added, 'billing surface', 'billing surfaces')} added, ${plural(removed, 'removed', 'removed')}, ${plural(changed, 'changed', 'changed')} in substance, and ${plural(routesAdded + routesRemoved + routesChanged, 'route', 'routes')} added, removed or re-stated.**`
+    : `**${baseDate} to ${headDate}: ${plural(added, 'billing surface', 'billing surfaces')} added to the map, ${plural(removed, 'removed', 'removed')}, ${plural(changed, 'changed', 'changed')} in substance, and ${plural(routesAdded + routesRemoved + routesChanged, 'route', 'routes')} added, removed or re-stated.**`
 
   const sentences = [headline]
+
+  // "Added" is a fact about the two models and never about Microsoft's release calendar.
+  // A surface is new here either because Microsoft published it inside the window, or
+  // because the earlier snapshot did not model something that already existed. Rolling
+  // those together reports our own modelling as a launch that never happened, so the
+  // qualifier is generated with the counts rather than left to whoever writes the post.
+  if (split.total > 0) {
+    sentences.push('Added, removed and changed describe the difference between the two models. A surface new to the map is not automatically new from Microsoft: it can also be something the earlier snapshot did not model. SOURCES.md records which, surface by surface.')
+  }
 
   // The counters printed on the image roll components, routes and regions into one
   // number, so they read higher than the sentence above. Say why, rather than leaving
@@ -330,7 +339,13 @@ function renderBlock(pair, baseDate, headDate, receipt) {
 
   return [
     BLOCK_OPEN,
-    `[![${alt}](deltas/${pair}/delta.png)](deltas/${pair}/delta.html)`,
+    // The image is the first clickable thing in the repository, so it must not
+    // land on the artifact. GitHub refuses to display delta.html at this size
+    // and raw.githubusercontent.com serves it as text/plain with nosniff, so
+    // both routes show source rather than a page. Point the hero at the
+    // readable list; the paragraph below the block links the artifact itself,
+    // with its size and the reason it has to be opened locally.
+    `[![${alt}](deltas/${pair}/delta.png)](SOURCES.md#what-changed-between-the-two-snapshots)`,
     '',
     caption,
     BLOCK_CLOSE,
