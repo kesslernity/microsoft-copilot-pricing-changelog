@@ -279,9 +279,17 @@ function renderBlock(pair, baseDate, headDate, receipt) {
   const boundaries = receipt.summary?.boundaries || {}
   const split = classify(receipt)
 
-  const added = sum(components, ['added']) + sum(boundaries, ['added'])
-  const removed = sum(components, ['removed']) + sum(boundaries, ['removed'])
-  const changed = sum(components, ['changed']) + sum(boundaries, ['changed'])
+  // A boundary is a grouping region, not a billing surface. Rolling the two together
+  // published "11 surfaces added" when 10 billing surfaces were added and the eleventh
+  // was a region, which also contradicted the counters on the image directly below it.
+  // Count surfaces as components only, and report regions separately.
+  const added = sum(components, ['added'])
+  const removed = sum(components, ['removed'])
+  const changed = sum(components, ['changed'])
+  const regionsAdded = sum(boundaries, ['added'])
+  const regionsRemoved = sum(boundaries, ['removed'])
+  const regionsChanged = sum(boundaries, ['changed'])
+  const regionsTouched = regionsAdded + regionsRemoved + regionsChanged
   const routesAdded = sum(connections, ['added'])
   const routesRemoved = sum(connections, ['removed'])
   const routesChanged = sum(connections, ['changed'])
@@ -289,9 +297,16 @@ function renderBlock(pair, baseDate, headDate, receipt) {
 
   const headline = split.total === 0
     ? `**${baseDate} to ${headDate}: nothing changed.** The comparator recorded no difference between the two snapshots.`
-    : `**${baseDate} to ${headDate}: ${plural(added, 'surface', 'surfaces')} added, ${plural(removed, 'removed', 'removed')}, ${plural(changed, 'changed', 'changed')} in substance, and ${plural(routesAdded + routesRemoved + routesChanged, 'route', 'routes')} added, removed or re-stated.**`
+    : `**${baseDate} to ${headDate}: ${plural(added, 'billing surface', 'billing surfaces')} added, ${plural(removed, 'removed', 'removed')}, ${plural(changed, 'changed', 'changed')} in substance, and ${plural(routesAdded + routesRemoved + routesChanged, 'route', 'routes')} added, removed or re-stated.**`
 
   const sentences = [headline]
+
+  // The counters printed on the image roll components, routes and regions into one
+  // number, so they read higher than the sentence above. Say why, rather than leaving
+  // a reader to decide which of the two is wrong.
+  if (split.total > 0 && regionsTouched > 0) {
+    sentences.push(`The counters on the image are higher because they also count routes and the ${plural(regionsTouched, 'grouping region', 'grouping regions')} that moved around these surfaces. A region is a boundary on the map, not something Microsoft bills for.`)
+  }
 
   if (split.total > 0) {
     const newsPart = split.terms === 0

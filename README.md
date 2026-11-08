@@ -7,7 +7,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/kesslernity/copilot-entitlement-map?style=flat-square)](https://github.com/kesslernity/copilot-entitlement-map/stargazers)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Start here, free:** [Who gets a Copilot seat, and what the metered layer adds](https://www.kesslernity.com/copilot-seat-decision-flow?utm_source=github&utm_medium=readme&utm_campaign=copilot-entitlement-map&utm_content=hero). One page, two gates, and the spend shape on the other side. This repository is the billing terms; that flow is the decision you make with them.
+**Start here, free:** [What a Copilot rollout actually costs](https://www.kesslernity.com/copilot-costs-guide?utm_source=github&utm_medium=readme&utm_campaign=copilot-entitlement-map&utm_content=hero). This repository is the billing terms. That guide is what you do with them.
 
 ---
 

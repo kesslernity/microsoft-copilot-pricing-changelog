@@ -73,7 +73,7 @@
       "type": "cloud",
       "label": "Microsoft 365 E7",
       "sublabel": "$99.00 user/month, annual",
-      "tag": "E5 + Copilot + Agent 365",
+      "tag": "E5, Copilot, Agent 365, Entra Suite",
       "pos": [
         640,
         40
@@ -676,6 +676,16 @@
         "Order only matters where a meter exists. With a standalone credit policy and no pay-as-you-go meter attached, exhausting prepaid credits stops the service until the next billing cycle. That is an outage, not an overage.",
         "The two prepaid pools run different clocks: pack credits replenish monthly and never roll over, P3 credits expire at the end of the annual term.",
         "Both pay-as-you-go and P3 decrement a Microsoft Azure Consumption Commitment."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "What one credit buys, Copilot Studio",
+      "items": [
+        "Published per-feature rates: classic answer 1 credit, generative answer 2, agent action 5, tenant graph grounding for messages 10.",
+        "Agent flow actions are 13 credits per 100 actions, so that surface is not billed per action.",
+        "Text and generative AI tools bill per 10 responses: 1 credit basic, 15 standard, 100 premium. Content processing is 8 credits per page.",
+        "The May 2026 table was not recovered, so this is the published state on this date and not a measured change."
       ]
     },
     {

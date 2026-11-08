@@ -9,15 +9,15 @@
   "proofLevel": "authored",
   "base": {
     "title": "Microsoft Copilot entitlement map: May 2026",
-    "rawSha256": "867e9fdacd4fbcd394cbff6927be3a216121fcd5d73cb0f8feba6f713622fc23",
-    "semanticSha256": "08f0cb77b514b79c9bda20ec82facc2395737d6079d4efc0aebfd4f83e1ed349",
-    "bytes": 12280
+    "rawSha256": "7c6dd913cb3de7645bee5d129a1233c7d112040d85391a3f9c43c2e42ed07f47",
+    "semanticSha256": "f027d881e25f1577c054a252f7347f25b698ed3ba73bf71a0f81b6e2d7501501",
+    "bytes": 12290
   },
   "head": {
     "title": "Microsoft Copilot entitlement map: November 2026",
-    "rawSha256": "2301997e5ee595d0b531150e8d636baf349ad8cd3682bd5e8e45f5a13b8000ad",
-    "semanticSha256": "936da55438cafb1108fe21624b390b5dc85030c42648dbe3bd78eb3af48938fa",
-    "bytes": 20240
+    "rawSha256": "7ac216b91511a3b3c6f36d7e88da961a86cca259a8d83299639f31e61218cb2d",
+    "semanticSha256": "843cb5874c3169b47fb175700ee6b33c361821db587e071e997084e78ae3ddcf",
+    "bytes": 20876
   },
   "summary": {
     "components": {
@@ -384,8 +384,8 @@
     "Boundary identity is conservatively derived from kind + label."
   ],
   "artifact": {
-    "sha256": "b8f20aec35277dbbdce6e758e4608167b4e2dfed84d1236f9439b3924aeaefb4",
-    "bytes": 2533357
+    "sha256": "48e4c0ff4cdca1f85bcd7fd55d4edeea602d1c7950c4f308ec575ed58111528b",
+    "bytes": 2534354
   },
   "validation": {
     "checksPassed": 28,
