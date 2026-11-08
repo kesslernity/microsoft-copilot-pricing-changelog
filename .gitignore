@@ -2,6 +2,13 @@
 # evidence are per-run and are not the product.
 .archify/
 
+# Per-model renders and finalize evidence, written by "snapshot.mjs --gate"
+# into each model's meta.output path. Also per-run, also not the product: the
+# delta under deltas/ is what readers open. Ignored rather than committed
+# because the clean-tree guard would otherwise refuse every run after the
+# first one that gated.
+out/
+
 # The delta directories under deltas/ are NOT ignored. They are generated, but
 # they are also what readers open, so they ship in the repository.
 
