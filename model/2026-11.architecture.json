@@ -118,7 +118,7 @@
       "type": "cloud",
       "label": "Microsoft Agent 365",
       "sublabel": "$15.00 user/month, annual",
-      "tag": "Prerequisite: E5, A5 or Bus Prem",
+      "tag": "Prerequisite licence required",
       "pos": [
         640,
         170
@@ -237,8 +237,8 @@
       "id": "excl-custom-agent-grounding",
       "type": "external",
       "label": "Custom agent grounding",
-      "sublabel": "Metered in Copilot Credits",
-      "tag": "Custom and third-party agents",
+      "sublabel": "Metered via the Work IQ APIs",
+      "tag": "Also users without a seat",
       "pos": [
         940,
         430
@@ -267,7 +267,7 @@
       "id": "ctrl-spend-limits",
       "type": "security",
       "label": "Spending policies",
-      "sublabel": "At least 2,000 credits/user",
+      "sublabel": "Per-user cap, 2,000 minimum",
       "tag": "Identity and resource based",
       "pos": [
         940,
@@ -654,6 +654,7 @@
         "The per-user subscription still covers Copilot Chat plus Copilot in Word, Excel, PowerPoint, OneNote, Outlook and Teams, with access to multiple models.",
         "Verbatim, p.14: 'There are no incremental charges for Work IQ accessed in Microsoft Copilot experiences such as chats, AI experiences in apps such as Word, Excel, PowerPoint, or agents natively included in Microsoft Copilot such as Researcher, Facilitator and Analyst.'",
         "Verbatim, pp.14 and 27: 'Microsoft Copilot is natively built on Work IQ and does not need to leverage Work IQ APIs.'",
+        "A custom agent is not metered for being custom. Learn's Copilot Studio billing-rates table carries a 'Used by Microsoft 365 Copilot licensed user' column reading 'No charge' on every row, tenant graph grounding at 10 credits included, and the licensing page states it plainly: 'If you have a Microsoft 365 Copilot license, using agents in Copilot Chat, Microsoft Teams, or SharePoint for classic answers, generative answers, or Microsoft Graph tenant grounding isn't charged when the agent runs with your authenticated identity.' Footnote 1 sets the conditions: standard harness, authenticated licensed identity, fair usage limits. Agent flows qualify only on the 'When an agent calls the flow' trigger, autonomous runs do not, and Computer-Using Agents are excluded.",
         "The seat is flat and unchanged at $30.00. The metered layer sits beside it, on top of it, not instead of it."
       ]
     },
@@ -662,9 +663,10 @@
       "title": "What the seat does not cover",
       "items": [
         "Verbatim, p.14: 'Work IQ APIs are not included as entitlements in the Microsoft Copilot license.' Licensing for the older Retrieval API and Chat API is unchanged and licensed users are not charged for them, 'for now'.",
-        "Verbatim from Learn: Work IQ 'is subject to usage-based billing for custom and third-party agents. Users without a Microsoft 365 Copilot license are billed based on usage.'",
+        "Verbatim from Learn, with the lead-in clause that scopes it: 'For Microsoft 365 Copilot licensed users, Work IQ is available in all Microsoft 365 Copilot experiences and agents. It is subject to usage-based billing for custom and third-party agents.' Second bullet, same page: 'Users without a Microsoft 365 Copilot license are billed based on usage.'",
+        "The charge follows the API path, not the word custom. Verbatim, June 2026 Partner Center notice: 'Users incur Work IQ API charges directly when they use custom agents built in Microsoft Copilot Studio, Foundry, or third-party AI platforms that are grounded in their Microsoft 365 data through Work IQ APIs.'",
         "Cowork needs a Copilot USL as its access gate, and that seat grants zero Cowork consumption. Cost is driven by models, runtime, context and tools.",
-        "Agent 365 is still $15.00 and still per user, but new purchases from 1 June 2026 need Microsoft 365 E5, A5 or Business Premium, or the Defender Suite plus the Purview Suite."
+        "Agent 365 is still $15.00 and still per user, but new purchases from 1 June 2026 need a prerequisite licence. Product Terms lists them in full: Microsoft 365 A5, E5 or G5; Business Premium; Defender Suite and Purview Suite; the Education pair; or Defender and Purview Suite FLW. Microsoft 365 E7 already contains E5 and Agent 365, so it is unaffected."
       ]
     },
     {
@@ -684,7 +686,10 @@
       "items": [
         "Published per-feature rates: classic answer 1 credit, generative answer 2, agent action 5, tenant graph grounding for messages 10.",
         "Agent flow actions are 13 credits per 100 actions, so that surface is not billed per action.",
-        "Text and generative AI tools bill per 10 responses: 1 credit basic, 15 standard, 100 premium. Content processing is 8 credits per page.",
+        "Text and generative AI tools (basic) and (standard) bill per 10 responses: 1 credit basic, 15 standard. Content processing is 8 credits per page.",
+        "Text and generative AI tools (premium) is the reasoning meter and it does not bill per response. Verbatim: 'It's billed as Text and generative AI tools (premium) per 1000 tokens, at 10 Copilot Credits', and the footnote adds that the charge 'is calculated from the exact number of billed tokens, not from the number of responses'.",
+        "So a reasoning model bills on two meters at once, the feature rate for the action plus the premium token rate for the reasoning. Microsoft's own illustrative worked example on that page bills a single message at 141 credits.",
+        "Every rate row carries a third column, 'Used by Microsoft 365 Copilot licensed user', reading 'No charge'. Footnote 1 scopes that to employee-facing use where the agent runs under the authenticated licensed user's identity, subject to fair-use limits; footnote 4 excludes Computer-Using Agents, and for agent flows the inclusion applies only to the 'When an agent calls the flow' trigger.",
         "The May 2026 table was not recovered, so this is the published state on this date and not a measured change."
       ]
     },
@@ -696,9 +701,9 @@
         "Copilot Credits went from a Copilot Studio currency to the tenant-pooled common currency across Cowork, Copilot Studio agents and apps, Dynamics 365 and Power Platform AI, and Work IQ APIs. The $0.01 rate did not move.",
         "Cowork moved from Frontier early access, unbilled, to general availability on 16 June 2026 with usage-based billing.",
         "Work IQ APIs did not exist publicly in May. They were announced 2 June 2026, reached general availability 16 June 2026, and created the entitlement boundary quoted above.",
-        "The metered service list in the admin centre grew from nothing to seven rows: Cowork, Advanced work in SharePoint, Advanced work in OneDrive, Work IQ API, Copilot Managed Runtime, Teams Phone Agent and Code.",
-        "Admin controls moved from the Power Platform admin center to a Microsoft 365 admin center Cost Management dashboard, with identity-based and resource-based policies, reader-only roles for finance, and a Graph API that reports credits and never currency.",
-        "Microsoft now publishes a floor it did not publish in May: 'Monthly budget limit for users: Set at least 2,000 credits per user per month.'",
+        "The metered service list in the admin center grew from nothing to seven rows: Cowork, Advanced work in SharePoint, Advanced work in OneDrive, Work IQ API, Copilot Managed Runtime, Teams Phone Agent and Code.",
+        "Admin controls were added in the Microsoft 365 admin center rather than moved there: a Cost Management dashboard with identity-based and resource-based policies, reader-only roles for finance, and a Graph API that reports credits and never currency. Power Platform admin center controls continue to apply until a Microsoft 365 spending policy covers that scope, and prepaid capacity pack consumption is still monitored only there.",
+        "Microsoft now publishes a floor on a control it did not publish in May: 'Monthly budget limit for users: Set at least 2,000 credits per user per month.' It floors the optional per-user cap an admin sets, not the amount billed.",
         "Microsoft renamed Microsoft 365 Copilot to Microsoft Copilot in August 2026, so the November licensing text reads 'the Microsoft Copilot license' where July read 'the Microsoft 365 Copilot license'.",
         "The Credits Guide grew from 12 pages in July 2026 to 30 pages, and its canonical PDF path changed from Microsoft-Copilot-Credits-Guide.pdf to CopilotCreditsGuide.pdf."
       ]
