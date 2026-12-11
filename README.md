@@ -9,6 +9,8 @@
 
 **Start here, free:** [What a Copilot rollout actually costs](https://www.kesslernity.com/copilot-costs-guide?utm_source=github&utm_medium=readme&utm_campaign=microsoft-copilot-pricing-changelog&utm_content=hero). This repository is a map of the billing terms, not the terms themselves. Your EA, MCA or CSP agreement is what governs.
 
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=microsoft-copilot-pricing-changelog&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+
 ---
 
 ## What changed, in one table
